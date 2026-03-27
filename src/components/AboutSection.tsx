@@ -33,12 +33,16 @@ const AboutSection = () => {
             <span className="text-primary">//</span> Sobre mim
           </h2>
           <p className="section-subtitle mb-12">
-            Sou desenvolvedor Front-End júnior, com experiência inicial em ambiente corporativo no desenvolvimento
-            de interfaces para sistemas ERP, dashboards operacionais e integrações com IoT. Tenho atuado com Vue.js,
-            Nuxt.js, React e TypeScript, sempre com foco em escrever código limpo, aprender com feedbacks e evoluir
-            tecnicamente a cada entrega. Em projetos reais, já contribui com melhorias de usabilidade e visualização
-            de dados, incluindo dashboards com atualização em tempo real. Meu objetivo é consolidar minha base como
-            desenvolvedor, evoluir para full stack e fortalecer o inglês para participar de projetos e times globais.
+            Sou desenvolvedor <span className="text-primary font-semibold">Front-End júnior</span>, com experiência
+            inicial em ambiente corporativo no desenvolvimento de interfaces para <span className="text-foreground font-semibold">sistemas ERP</span>,
+            <span className="text-foreground font-semibold"> dashboards operacionais</span> e integrações com <span className="text-foreground font-semibold">IoT</span>.
+            Tenho atuado com <span className="text-foreground font-semibold">Vue.js</span>, <span className="text-foreground font-semibold">Nuxt.js</span>,
+            <span className="text-foreground font-semibold"> React</span> e <span className="text-foreground font-semibold">TypeScript</span>,
+            sempre com foco em escrever código limpo, aprender com feedbacks e evoluir tecnicamente a cada entrega.
+            Em projetos reais, já contribui com melhorias de usabilidade e visualização de dados, incluindo dashboards
+            com <span className="text-foreground font-semibold">atualização em tempo real</span>. Meu objetivo é
+            consolidar minha base como desenvolvedor, evoluir para <span className="text-primary font-semibold">full stack </span>
+            e fortalecer o <span className="text-primary font-semibold">inglês</span> para participar de projetos e times globais.
           </p>
         </motion.div>
 

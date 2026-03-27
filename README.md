@@ -1,73 +1,145 @@
-# Welcome to your Lovable project
+# Portfolio - Matheus Lino
 
-## Project info
+Portfólio profissional desenvolvido com foco em experiência visual, performance e apresentação de projetos reais.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Demo
 
-## How can I edit this code?
+- Produção: https://matheus-lino-front-end-portfolio-ma-one.vercel.app
+- Repositório: https://github.com/Matheus-Lino/portifolio_atualizado
 
-There are several ways of editing your application.
+## Visão Geral
 
-**Use Lovable**
+O projeto apresenta:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- Seção Hero com identidade visual personalizada
+- Sobre mim com palavras-chave destacadas
+- Tecnologias separadas por Front-end e Back-end
+- Projetos em formato de case (com foco em contexto, stack e entregas)
+- Experiência organizada por empresa e projetos
+- Formação e certificados com visualização de PDF em modal
+- Contato com envio de e-mail via Supabase Edge Function + Resend
 
-Changes made via Lovable will be committed automatically to this repo.
+## Stack
 
-**Use your preferred IDE**
+### Front-end
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- shadcn/ui + Radix UI
+- Lucide React
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Backend/Infra
 
-Follow these steps:
+- Supabase (cliente + Edge Functions)
+- Resend (envio de e-mail do formulário)
+- Vercel (deploy)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Testes e Qualidade
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- Vitest
+- Testing Library
+- ESLint
 
-# Step 3: Install the necessary dependencies.
-npm i
+## Estrutura do Projeto
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```txt
+.
+|- public/
+|  |- certificates/
+|- src/
+|  |- components/
+|  |- hooks/
+|  |- integrations/supabase/
+|  |- pages/
+|- supabase/
+|  |- functions/send-contact-email/
+|- package.json
+```
+
+## Requisitos
+
+- Node.js 18+ (recomendado 20+)
+- npm (ou pnpm/yarn/bun)
+
+## Como Rodar Localmente
+
+```bash
+# 1) Clonar o repositório
+git clone https://github.com/Matheus-Lino/portifolio_atualizado.git
+
+# 2) Entrar na pasta
+cd portifolio_atualizado
+
+# 3) Instalar dependências
+npm install
+
+# 4) Subir ambiente de desenvolvimento
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Aplicação local padrão: http://localhost:5173
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Scripts Disponíveis
 
-**Use GitHub Codespaces**
+```bash
+npm run dev         # inicia ambiente de desenvolvimento
+npm run build       # build de produção
+npm run preview     # preview do build local
+npm run lint        # lint do projeto
+npm run test        # roda testes (vitest run)
+npm run test:watch  # roda testes em modo watch
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Variáveis de Ambiente
 
-## What technologies are used for this project?
+Crie um arquivo .env.local com:
 
-This project is built with:
+```env
+VITE_SUPABASE_URL=...
+VITE_SUPABASE_PUBLISHABLE_KEY=...
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+### Edge Function de Contato
 
-## How can I deploy this project?
+A função em supabase/functions/send-contact-email usa a variável:
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+```env
+RESEND_API_KEY=...
+```
 
-## Can I connect a custom domain to my Lovable project?
+Essa variável deve ser configurada no ambiente do Supabase, não no front-end.
 
-Yes, you can!
+## Deploy
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+### Vercel (CLI)
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+```bash
+# produção
+npx vercel --prod
+```
+
+### Deploy automático por Git
+
+Conecte o repositório no projeto da Vercel para gerar deploy a cada push na branch principal.
+
+## Boas Práticas Aplicadas
+
+- Organização por componentes
+- Responsividade mobile-first
+- Animações com propósito (sem excesso)
+- Sem versionar arquivos sensíveis (.env ignorado)
+- Conteúdo alinhado ao perfil profissional júnior em evolução
+
+## Autor
+
+Matheus Lino
+
+- LinkedIn: https://www.linkedin.com/in/matheuslinodev/
+- GitHub: https://github.com/Matheus-Lino
+
+## Licença
+
+Uso pessoal e portfólio profissional.
